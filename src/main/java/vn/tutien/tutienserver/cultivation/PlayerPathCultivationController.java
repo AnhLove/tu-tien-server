@@ -19,4 +19,11 @@ public class PlayerPathCultivationController {
             @PathVariable Byte pathId) {
         return playerPathCultivationService.startCultivation(playerId, pathId);
     }
+
+    @PostMapping("/{pathId}/collect")
+    public PlayerPathCultivation collectTuVi(
+            @PathVariable Long playerId,
+            @PathVariable Byte pathId) {
+        return playerPathCultivationService.collectTuVi(playerId, pathId);
+    }
 }
